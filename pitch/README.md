@@ -322,15 +322,18 @@ These questions can reveal whether the pitch communicates the intended wedge wit
 - Initial pitch worksheet: **Received and reviewed**
 - Narrative structure: **Defined**
 - Visual direction: **Provisional green-and-white direction received**
-- Exact interview quote: **Pending**
-- Confirmed team information: **Pending**
-- Final next steps: **Pending**
-- Editable PowerPoint deck: **Not yet created**
+- Exact interview quote: **Pending — placeholder in deck**
+- Confirmed team information: **Pending — placeholder in deck**
+- Final next steps: **Draft list included in deck (slide 9)**
+- Editable PowerPoint deck: **Draft created — `GreenBridge-Pitch-Deck.pptx`**
+
+A simplified 9-slide draft following the structure above has been produced as an editable `.pptx`. It uses the provisional green-and-white palette from this brief and is otherwise ready to present, **except** for slide 7 (interview evidence) and slide 8 (team), which contain clearly marked placeholders — these must be replaced with the confirmed quote/attribution and team details before the deck is used with an audience.
 
 ## Folder contents
 
 ```text
 pitch/
+├── GreenBridge-Pitch-Deck.pptx   # Draft 9-slide Kawasaki-style pitch deck (editable)
 ├── IMG_8328.PNG    # Initial pitch worksheet screenshot
 ├── IMG_8329.PNG    # Worksheet continuation and visual direction
 └── README.md       # Comprehensive pitch-deck brief and project status
